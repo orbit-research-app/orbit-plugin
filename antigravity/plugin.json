@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "orbit-research-app",
+  "displayName": "ORBIT",
+  "version": "2.0.0",
+  "description": "Research tools from ORBIT: search papers and datasets, match journals, check references and format a paper. Paid steps ask you first.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find journals in ORBIT for my title and abstract, with their publishing fees",
+    "Search ORBIT for papers on my topic and draft related work that cites only them",
+    "Check my reference list with ORBIT and tell me the price before you run it"
+  ],
+  "author": {
+    "name": "Aditya Singh",
+    "url": "https://orbit-research.app"
+  },
+  "homepage": "https://orbit-research.app/docs/connector/",
+  "license": "MIT"
+}
