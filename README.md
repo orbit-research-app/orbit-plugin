@@ -20,7 +20,7 @@ It works in Claude, Claude Code, Cursor and Antigravity, and in any app that tak
 - **The connector:** ORBIT's MCP server at `https://mcp.orbit-research.app/mcp`, with 17 tools. You sign in on ORBIT's own page, and you can disconnect at any time.
 - **The guide:** a plain-text skill that tells your assistant which tool to use, what it costs, when to ask you first and how to check what comes back.
 
-No scripts, no hooks, no keys.
+No scripts, no hooks, no keys. One request is written out in the guide: it sends the Word file you name to ORBIT and saves the finished file in your Downloads folder.
 
 ## Install
 

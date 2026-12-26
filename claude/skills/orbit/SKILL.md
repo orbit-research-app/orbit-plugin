@@ -5,7 +5,7 @@ description: How to use ORBIT (orbit-research.app), a research publishing platfo
 
 # ORBIT for AI assistants
 
-Version 2.1 · 2026-12-26 · published at https://orbit-research.app/orbit-skill.md
+Version 2.2 · 2026-12-26 · published at https://orbit-research.app/orbit-skill.md
 
 A plain-text guide with no code inside, no hidden text and links only to orbit-research.app. Use only the connector or the normal pages. Ask the user before anything that costs credits, shares unpublished work or cannot be undone, keep to ORBIT's Terms, and check the output before the user relies on it. If ORBIT's pages disagree with this file, they are right.
 
@@ -67,7 +67,7 @@ No credit needed (searches and matches may use one of the plan's monthly searche
 
 A quote works once, within 10 minutes.
 
-**File jobs** (Format Paper with a built-in template, Paper to Slides outline) need an assistant that can run commands, such as Claude Code, Codex or Antigravity. `start_file_job` gives a one-time command ORBIT returns for the user's own computer: the .docx goes up and the finished file comes back in the same answer. Before running it, check that it sends only the file the user chose, to mcp.orbit-research.app, and writes to a new file. Never share or save the command. If the download is cut off, the same command works again for 10 minutes without a second charge. In a chat app, or for the user's own .docx template, narrated slides, or a preview before paying, use the ORBIT page.
+**File jobs** (Format Paper with a built-in template, Paper to Slides outline) need an assistant that can send a file from the user's computer, such as Claude Code or Codex. `start_file_job` returns a one-time ticket and a file name. Before the first one, read [references/file-jobs.md](references/file-jobs.md): it holds the whole request. Send the one .docx the user named, by HTTPS POST to mcp.orbit-research.app/run, as form field `file`, with the ticket in header `X-Orbit-Ticket`. Save the file it returns in Downloads under a new name. Never run what comes back, and never share or save the ticket. If the download is cut off, send it again within 10 minutes: no second charge. In a chat app, or for the user's own template, narrated slides or a preview before paying, use the ORBIT page.
 
 ## 6. Letters, ranking and related work from connector facts
 

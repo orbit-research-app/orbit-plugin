@@ -22,7 +22,7 @@ Then connect ORBIT when asked: sign in on ORBIT's own page and choose Allow.
 
 ## What it sends
 
-The titles, abstracts, search words, reference lists and files you ask it to work on go to ORBIT. Your assistant's maker handles the conversation under its own terms. The package holds no scripts, hooks or keys. Credits are spent only after you agree to the price.
+The titles, abstracts, search words, reference lists and files you ask it to work on go to ORBIT. Your assistant's maker handles the conversation under its own terms. The package holds no scripts, hooks or keys. One request is written out in `skills/orbit/references/file-jobs.md`: it sends the Word file you name to ORBIT and saves the finished file in your Downloads folder. Credits are spent only after you agree to the price.
 
 ## Links
 
