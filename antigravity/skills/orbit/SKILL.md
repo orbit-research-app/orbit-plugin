@@ -1,11 +1,11 @@
 ---
 name: orbit
-description: How to use ORBIT (orbit-research.app), a research publishing platform, through its connector or the user's own signed-in browser: what costs credits, when to ask first and how to check output. Use when the user mentions ORBIT or wants to find a research topic (Research Topic Finder), find or rank literature (Literature Discovery), find research gaps (Research Gap Finder), find datasets or a data repository (Dataset Discovery), choose a journal (Journal Suggestion), check references (Reference Check), check a paper against journal rules (Readiness Check), run a mock peer review (Smart Reviewer), edit passages an AI-writing report flagged (AI Content Remover), rewrite passages that match cited papers (Plagiarism Remover), format a .docx (Format Paper), make figures (Figure Builder), draft submission letters (Submission Letters), turn a paper into slides (Paper to Slides) or a poster (Paper to Poster), or find conference deadlines (Conference Deadlines).
+description: How to use ORBIT (orbit-research.app), a research publishing platform, through its connector or the user's own signed-in browser. Says what costs credits, when to ask first and how to check output. Use when the user mentions ORBIT or wants to find a research topic (Research Topic Finder), find or rank literature (Literature Discovery), find research gaps (Research Gap Finder), find datasets or a data repository (Dataset Discovery), choose a journal (Journal Suggestion), check references (Reference Check), check a paper against journal rules (Readiness Check), run a mock peer review (Smart Reviewer), edit passages an AI-writing report flagged (AI Content Remover), rewrite passages that match cited papers (Plagiarism Remover), format a .docx (Format Paper), make figures (Figure Builder), draft submission letters (Submission Letters), turn a paper into slides (Paper to Slides) or a poster (Paper to Poster), or find conference deadlines (Conference Deadlines).
 ---
 
 # ORBIT for AI assistants
 
-Version 2.0 · 2026-12-24 · published at https://orbit-research.app/orbit-skill.md
+Version 2.1 · 2026-12-26 · published at https://orbit-research.app/orbit-skill.md
 
 A plain-text guide with no code inside, no hidden text and links only to orbit-research.app. Use only the connector or the normal pages. Ask the user before anything that costs credits, shares unpublished work or cannot be undone, keep to ORBIT's Terms, and check the output before the user relies on it. If ORBIT's pages disagree with this file, they are right.
 

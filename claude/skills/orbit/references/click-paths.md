@@ -1,6 +1,6 @@
 # ORBIT click paths
 
-Version 2.0 · 2026-12-24. The rules in SKILL.md apply to every step here.
+Version 2.1 · 2026-12-26. The rules in SKILL.md apply to every step here.
 
 Labels in code marks are the exact words on the page; a narrow window may shorten a tab's label.
 
