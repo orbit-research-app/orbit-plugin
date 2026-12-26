@@ -1,6 +1,6 @@
 # ORBIT click paths
 
-Version 2.3 · 2026-12-26. The rules in SKILL.md apply to every step here.
+Version 2.4 · 2026-12-26. The rules in SKILL.md apply to every step here.
 
 Labels in code marks are the exact words on the page; a narrow window may shorten a tab's label.
 
@@ -85,28 +85,6 @@ Never add names or affiliations to a blind-review paper to pass a check.
 2. Done when the results show. Choose a journal or `No specific journal` and a style, then `Download .docx`, `Download .bib` or `Open in Overleaf` (sends the list to Overleaf: ask first).
 
 "No reference section found": the paper needs a References heading. Treat each disagreement as a question: open the DOI and decide.
-
-### AI Content Remover
-
-`/dashboard/ai-content-remover`. Needs the user's AI key. Files are stored encrypted for a short time: up to 30 minutes while checking, about 1 hour after a run.
-
-1. `Drop your manuscript here` and `Drop the report PDF here` (a Turnitin or iThenticate AI-writing report, up to 10 MB each). Choose `Low · 3 credits` or `High · 4 credits`. Press `Start the free look · Free`.
-2. The user ticks "Your manuscript text is sent to (their provider) using your own key." Then, after their yes, `Run Low · 3 credits` or `Run High · 4 credits`.
-3. Done when "Your edited paper is ready" shows. Download `Tracked changes (.docx)`, `Clean copy (.docx)`, `Change list (.json)` at once.
-
-Say plainly: no score is promised. The user accepts or rejects each change in Word and follows the journal's rule on disclosing AI use.
-
-### Plagiarism Remover
-
-`/dashboard/plagiarism-remover`. Needs the user's AI key and a free OpenAlex key. Files are stored encrypted for up to 30 minutes while checking, about 1 hour after a run, or 24 hours with the email option.
-
-1. `Drop your manuscript here`; optionally `Drop your Turnitin report here` and `Add PDFs` of cited papers (up to 10). Press `Check similarity · Free` (can take over two minutes). `Check again with these PDFs` is optional.
-2. Choose `Low` or `High`. The user ticks the consent box. After their yes, press `Reduce similarity · Low · 2 credits` (or High).
-3. Done when "Your reworded paper is ready" shows. Download the same three files.
-
-Say plainly: the free number is an estimate, not a Turnitin score, and no score is promised. It is not a way to hide copying: uncited text needs a citation, not rewording.
-
-Expired free check: run it again. Missing OpenAlex key: the user adds it on Profile.
 
 ### Smart Reviewer
 

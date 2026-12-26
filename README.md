@@ -126,6 +126,10 @@ An account is free. ORBIT tells you the price of a paid job, and nothing is spen
 
 Titles, abstracts, search words, reference lists and files you ask it to work on go to ORBIT. Your assistant's maker handles the conversation under its own terms. The connector cannot change your account, see your saved AI keys or delete anything. Read the [privacy policy](https://orbit-research.app/privacy/).
 
+## Other AI models
+
+The connector's tools look things up in scholarly databases or follow fixed rules, and use no AI model. Some tools on ORBIT's website do: another AI model writes the result in Submission Letters, narrated slides, diagrams from text, the Smart Reviewer, the Research Gap Finder, posters shortened by AI, and the ranking and summaries in literature and topic search. That model runs on your own key, at the company you chose on your ORBIT profile: OpenAI, Anthropic or Groq. Reading a journal's guidelines from a link or a PDF uses a model at Groq or OpenRouter, on ORBIT's account.
+
 ## Folders
 
 | Folder | For |

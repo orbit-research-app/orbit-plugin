@@ -1,6 +1,6 @@
 # ORBIT file jobs
 
-Version 2.3 · 2026-12-26. The rules in SKILL.md apply here too.
+Version 2.4 · 2026-12-26. The rules in SKILL.md apply here too.
 
 For Format Paper with a built-in template and for a Paper to Slides outline, after the user has agreed to the price and `start_file_job` has answered.
 

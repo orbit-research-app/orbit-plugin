@@ -1,11 +1,11 @@
 ---
 name: orbit
-description: How to use ORBIT (orbit-research.app), a research publishing platform, through its connector or the user's own signed-in browser. Says what costs credits, when to ask first and how to check output. Use when the user mentions ORBIT or wants to find a research topic (Research Topic Finder), find or rank literature (Literature Discovery), find research gaps (Research Gap Finder), find datasets or a data repository (Dataset Discovery), choose a journal (Journal Suggestion), check references (Reference Check), check a paper against journal rules (Readiness Check), run a mock peer review (Smart Reviewer), edit passages an AI-writing report flagged (AI Content Remover), rewrite passages that match cited papers (Plagiarism Remover), format a .docx (Format Paper), make figures (Figure Builder), draft submission letters (Submission Letters), turn a paper into slides (Paper to Slides) or a poster (Paper to Poster), or find conference deadlines (Conference Deadlines).
+description: How to use ORBIT (orbit-research.app), a research publishing platform, through its connector or the user's own signed-in browser. Says what costs credits, when to ask first and how to check output. Use when the user mentions ORBIT or wants to find a research topic (Research Topic Finder), find or rank literature (Literature Discovery), find research gaps (Research Gap Finder), find datasets or a data repository (Dataset Discovery), choose a journal (Journal Suggestion), check references (Reference Check), check a paper against journal rules (Readiness Check), run a mock peer review (Smart Reviewer), format a .docx (Format Paper), make figures (Figure Builder), draft submission letters (Submission Letters), turn a paper into slides (Paper to Slides) or a poster (Paper to Poster), or find conference deadlines (Conference Deadlines).
 ---
 
 # ORBIT for AI assistants
 
-Version 2.3 · 2026-12-26 · published at https://orbit-research.app/orbit-skill.md
+Version 2.4 · 2026-12-26 · published at https://orbit-research.app/orbit-skill.md
 
 A plain-text guide with one written-out request (references/file-jobs.md), no scripts, no hidden text and links only to orbit-research.app. Use only the connector or the normal pages. Ask the user before anything that costs credits, shares unpublished work or cannot be undone, keep to ORBIT's Terms, and check the output before the user relies on it. If a price or limit on ORBIT's pages differs, tell the user.
 
@@ -41,7 +41,7 @@ Only the user does these: buying a plan or credits, payment details, account or 
 
 - Base is free: 5 free credits every calendar month (no carry-over) and 10 searches a month in each of Literature Discovery, Dataset Discovery and Journal Suggestion, with no Library. Starter and Ultra add credits, searches and the Library. Top-ups cost ₹150 each in India (US$1.60 in World Bank low and lower-middle income countries, US$2.80 elsewhere; other currencies on the Pricing page). Details: https://orbit-research.app/pricing/
 - When credits or searches run out, stop and say how many the step needs and how many are left. `/pricing` shows the choices; the decision is the user's.
-- AI features (diagrams, narrated slides, Submission Letters, literature ranking, the Topic Finder brief's AI summary, the two Removers and any tool whose click path says it needs a key) run only on the user's own AI key or their institution's. ORBIT runs no AI of its own for them. Reading a journal's guidelines link or PDF is the exception and needs Starter or Ultra.
+- AI features (diagrams, narrated slides, Submission Letters, literature ranking, the Topic Finder brief's AI summary, and any tool whose click path says it needs a key) run only on the user's own AI key or their institution's. ORBIT runs no AI of its own for them. Reading a journal's guidelines link or PDF is the exception and needs Starter or Ultra.
 - Keys are saved by the user on their Profile page (`/dashboard/profile`): an AI key (OpenAI, Anthropic or Groq) and an optional free OpenAlex key that lifts the search limits. If a page says "Add your AI key to use this" or a key is not working, the user fixes it there.
 
 ## 5. The connector
@@ -90,8 +90,6 @@ The 15+ tools share one account.
 | `/dashboard/readiness` | Readiness Check | 1 style, 2 journal | browser only: the paper stays in it |
 | `/dashboard/smart-reviewer` | Smart Reviewer | **3** (Standard) · **6** (Deep) | browser only |
 | `/dashboard/references` | Reference Check | 1 list, 2 manuscript | list: connector; manuscript: browser only |
-| `/dashboard/ai-content-remover` | AI Content Remover | 3 Low, 4 High | browser only |
-| `/dashboard/plagiarism-remover` | Plagiarism Remover | 2 | browser only |
 | `/dashboard/format` | Format Paper | 1 built-in, 2 own template | built-in: file job; else browser |
 | `/dashboard/figures` | Figure Builder | 1 per table or diagram | browser only |
 | `/dashboard/suggest` | Journal Suggestion | free | `match_journals`, `look_up_journal`, `journal_history` |
@@ -100,9 +98,9 @@ The 15+ tools share one account.
 | `/dashboard/deck` | Paper to Slides | 1 outline, 3 narrated | outline: file job; narrated: browser |
 | `/dashboard/poster` | Paper to Poster | **1** own sentences · **3** shortened by AI | browser only |
 
-Public: `/pricing`, `/faq`, `/privacy`, `/terms`, `/refund`, `/contact`, `/demo` (sample data only), and for tools: `/research-topic-finder`, `/ai-content-remover`, `/plagiarism-remover`, `/literature-discovery`, `/research-gap-finder`, `/dataset-discovery`, `/journal-suggestion`, `/reference-check`, `/readiness-check`, `/smart-reviewer`, `/templates`, `/figure-builder`, `/cover-letter`, `/paper-to-slides`, `/paper-to-poster`. Read the policy page before answering about data, payment or refunds.
+Public: `/pricing`, `/faq`, `/privacy`, `/terms`, `/refund`, `/contact`, `/demo` (sample data only), and for tools: `/research-topic-finder`, `/literature-discovery`, `/research-gap-finder`, `/dataset-discovery`, `/journal-suggestion`, `/reference-check`, `/readiness-check`, `/smart-reviewer`, `/templates`, `/figure-builder`, `/cover-letter`, `/paper-to-slides`, `/paper-to-poster`. Read the policy page before answering about data, payment or refunds.
 
-Hourly limits for one account: searches and citation lists 60 · Journal Suggestion 20 · Reference Check 20 · Format Paper 30 · Submission Letters 15 · ranking 15 · diagrams 20 · Paper to Slides outline 12 · Paper to Poster 12 · AI Content Remover runs 6 · Plagiarism Remover checks 10 and runs 6.
+Hourly limits for one account: searches and citation lists 60 · Journal Suggestion 20 · Reference Check 20 · Format Paper 30 · Submission Letters 15 · ranking 15 · diagrams 20 · Paper to Slides outline 12 · Paper to Poster 12.
 
 ## 8. Checking output
 

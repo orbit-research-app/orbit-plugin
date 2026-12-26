@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "orbit-research-app",
   "displayName": "ORBIT",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Research tools from ORBIT: search papers and datasets, match journals, check references and format a paper. Paid steps ask you first.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
