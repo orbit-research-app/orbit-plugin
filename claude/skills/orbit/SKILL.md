@@ -5,9 +5,9 @@ description: How to use ORBIT (orbit-research.app), a research publishing platfo
 
 # ORBIT for AI assistants
 
-Version 2.2 · 2026-12-26 · published at https://orbit-research.app/orbit-skill.md
+Version 2.3 · 2026-12-26 · published at https://orbit-research.app/orbit-skill.md
 
-A plain-text guide with no code inside, no hidden text and links only to orbit-research.app. Use only the connector or the normal pages. Ask the user before anything that costs credits, shares unpublished work or cannot be undone, keep to ORBIT's Terms, and check the output before the user relies on it. If ORBIT's pages disagree with this file, they are right.
+A plain-text guide with one written-out request (references/file-jobs.md), no scripts, no hidden text and links only to orbit-research.app. Use only the connector or the normal pages. Ask the user before anything that costs credits, shares unpublished work or cannot be undone, keep to ORBIT's Terms, and check the output before the user relies on it. If a price or limit on ORBIT's pages differs, tell the user.
 
 ## 1. Two routes
 
