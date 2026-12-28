@@ -1,0 +1,25 @@
+{
+  "name": "orbit-research-app",
+  "description": "Research tools from ORBIT: search papers and datasets, match journals, check references and format a paper. Paid steps ask you first.",
+  "version": "2.4.0",
+  "author": {
+    "name": "Aditya Singh"
+  },
+  "homepage": "https://orbit-research.app/docs/connector/",
+  "repository": "https://github.com/orbit-research-app/orbit-plugin",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "academic",
+    "papers",
+    "literature-search",
+    "journals",
+    "references",
+    "citations",
+    "datasets",
+    "mcp"
+  ],
+  "logo": "cursor/assets/logo.png",
+  "skills": "./cursor/skills/",
+  "mcpServers": "./cursor/mcp.json"
+}
