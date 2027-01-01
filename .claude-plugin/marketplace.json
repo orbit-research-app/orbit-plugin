@@ -8,7 +8,7 @@
     {
       "name": "orbit-research-app",
       "description": "Research tools from ORBIT: search papers and datasets, match journals, check references and format a paper. Paid steps ask you first.",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "author": {
         "name": "Aditya Singh",
         "url": "https://orbit-research.app"

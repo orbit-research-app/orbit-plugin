@@ -33,8 +33,8 @@ No scripts, no hooks, no keys. One request is written out in the guide: it sends
 
 **Claude**
 
-1. Open Connectors in Claude's settings. Choose Add, then Add custom connector, and paste the address.
-2. Press Connect. Sign in on ORBIT's own page and choose Allow.
+1. Open claude.ai/directory, search for ORBIT Papers and add ORBIT. Sign in on ORBIT's own page and choose Allow.
+2. If you cannot see it there, open Connectors in Claude's settings, choose Add, then Add custom connector, paste the address and press Connect.
 
 ```
 https://mcp.orbit-research.app/mcp
@@ -128,7 +128,7 @@ Titles, abstracts, search words, reference lists and files you ask it to work on
 
 ## Other AI models
 
-The connector's tools look things up in scholarly databases or follow fixed rules, and use no AI model. Some tools on ORBIT's website do: another AI model writes the result in Submission Letters, narrated slides, diagrams from text, the Smart Reviewer, the Research Gap Finder, posters shortened by AI, and the ranking and summaries in literature and topic search. That model runs on your own key, at the company you chose on your ORBIT profile: OpenAI, Anthropic or Groq. Reading a journal's guidelines from a link or a PDF uses a model at Groq or OpenRouter, on ORBIT's account.
+The connector's tools look things up in scholarly databases or follow fixed rules, and use no AI model. Some tools on ORBIT's website do: another AI model writes the result in Submission Letters, narrated slides, diagrams from text, the Smart Reviewer, the Research Gap Finder, posters shortened by AI, and the ranking and summaries in literature and topic search. That model runs on your own key, at the company you chose on your ORBIT profile: OpenAI, Anthropic, Groq or OpenRouter. Reading a journal's guidelines from a link or a PDF uses a model at Groq or OpenRouter, on ORBIT's account.
 
 ## Folders
 

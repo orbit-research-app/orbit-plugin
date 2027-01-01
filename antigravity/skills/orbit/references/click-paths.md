@@ -1,6 +1,6 @@
 # ORBIT click paths
 
-Version 2.4 · 2026-12-26. The rules in SKILL.md apply to every step here.
+Version 2.5 · 2026-12-26. The rules in SKILL.md apply to every step here.
 
 Labels in code marks are the exact words on the page; a narrow window may shorten a tab's label.
 
@@ -88,7 +88,7 @@ Never add names or affiliations to a blind-review paper to pass a check.
 
 ### Smart Reviewer
 
-`/dashboard/smart-reviewer`. AI-simulated review, not a prediction of any journal's decision. Needs the user's OpenAI, Anthropic or Groq key. The paper is kept encrypted until the review is ready, the review for 24 hours.
+`/dashboard/smart-reviewer`. AI-simulated review, not a prediction of any journal's decision. Needs the user's OpenAI, Anthropic, Groq or OpenRouter key. The paper is kept encrypted until the review is ready, the review for 24 hours.
 
 1. `Drop your manuscript here` (.docx, .doc, .odt or .rtf, in English, up to 10 MB). Choose `Standard · 3 credits` or `Deep · 6 credits`; under `More options` a journal (`Start typing a journal name`) and `Document type`.
 2. Press `Start the free look · Free`.
@@ -99,7 +99,7 @@ Never add names or affiliations to a blind-review paper to pass a check.
 
 ### Format Paper
 
-`/dashboard/format`. 42 built-in templates, or the user's own.
+`/dashboard/format`. 44 built-in templates, or the user's own.
 
 1. `Drop your research paper here` (.docx, .doc, .odt, .rtf, .docm or .zip, up to 10 MB). `Choose a template`.
 2. Press a template name, or `Custom Template` and drop their .docx or .dotx. `Continue`.
@@ -113,7 +113,7 @@ A "looks like a journal's template, not your paper" message: upload their own dr
 `/dashboard/figures`
 
 - `From a table`: `Drop CSV, TSV or XLSX here, or choose one`, or `Or paste a table` and `Parse pasted table`. `Analyse table · 1 credit` spends it. Pick a chart, set `Figure title`, `Printed width`, `Colours`. Never retype the user's numbers.
-- `From text`: paste the user's own words (15 to 1,500), pick a type, `Build diagram · 1 credit`. Needs their AI key. A missing count stays "n = ?": never fill it with a worked-out number.
+- `From text`: paste the user's own words (15 to 1,500), pick a type, `Build diagram · 1 credit`. Uses AI. A missing count stays "n = ?": never fill it with a worked-out number.
 - `Check a figure` (free): pick `Journal or publisher` and `What the figure is`, then upload.
 
 Download `SVG`, `PNG 300 DPI`, `600`, `1200`, the same for `TIFF`, `Vector PDF` or `Slide (.pptx)`. Check every point and box against the source.
@@ -129,7 +129,7 @@ Download `SVG`, `PNG 300 DPI`, `600`, `1200`, the same for `TIFF`, `Vector PDF` 
 
 ### Submission Letters
 
-`/dashboard/cover-letter`. Needs the user's AI key. Nothing is saved, so copy or download before leaving.
+`/dashboard/cover-letter`. Uses AI. Nothing is saved, so copy or download before leaving.
 
 1. Choose `New submission`, `Resubmission` or `Transfer`. Fill the journal box, `Paper title`, `Abstract` (120 characters or more), and for resubmission `What you changed`; for transfer the first journal and who suggested the move.
 2. Press `Draft the cover letter · 1 credit` (or resubmission / transfer letter).
@@ -142,7 +142,7 @@ Response to reviewers: choose `Response`, paste `The reviewers' comments`, `Spli
 `/dashboard/deck`
 
 1. `Drop a .docx here, or choose one` (up to 10 MB, 250 words or more).
-2. Pick `Conference talk`, `Thesis or viva defense`, `Lab meeting or journal club` or `Lightning talk` and a length. Tab `Outline · 1 credit` or `Narrated · 3 credits` (needs their AI key).
+2. Pick `Conference talk`, `Thesis or viva defense`, `Lab meeting or journal club` or `Lightning talk` and a length. Tab `Outline · 1 credit` or `Narrated · 3 credits` (uses AI).
 3. Press `Plan the talk`. The credit is spent here.
 4. Review: `Remove slide N`, edit, `Done`. Pick a theme, `Build and download` (free; the file downloads by itself). `Try another theme` is free.
 

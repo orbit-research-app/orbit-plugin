@@ -5,7 +5,7 @@ description: How to use ORBIT (orbit-research.app), a research publishing platfo
 
 # ORBIT for AI assistants
 
-Version 2.4 · 2026-12-26 · published at https://orbit-research.app/orbit-skill.md
+Version 2.5 · 2026-12-26 · published at https://orbit-research.app/orbit-skill.md
 
 A plain-text guide with one written-out request (references/file-jobs.md), no scripts, no hidden text and links only to orbit-research.app. Use only the connector or the normal pages. Ask the user before anything that costs credits, shares unpublished work or cannot be undone, keep to ORBIT's Terms, and check the output before the user relies on it. If a price or limit on ORBIT's pages differs, tell the user.
 
@@ -39,10 +39,10 @@ Only the user does these: buying a plan or credits, payment details, account or 
 
 ## 4. Credits, plans and keys
 
-- Base is free: 5 free credits every calendar month (no carry-over) and 10 searches a month in each of Literature Discovery, Dataset Discovery and Journal Suggestion, with no Library. Starter and Ultra add credits, searches and the Library. Top-ups cost ₹150 each in India (US$1.60 in World Bank low and lower-middle income countries, US$2.80 elsewhere; other currencies on the Pricing page). Details: https://orbit-research.app/pricing/
+- Base is free: 5 free credits every calendar month (no carry-over) and 10 searches a month in each of Literature Discovery, Dataset Discovery and Journal Suggestion, with no Library. Starter (₹799 a month, 30 credits) and Ultra (₹1,499 a month, 65 credits) add credits, searches, the Library and ORBIT's AI. Top-ups are no longer sold. Details: https://orbit-research.app/pricing/
 - When credits or searches run out, stop and say how many the step needs and how many are left. `/pricing` shows the choices; the decision is the user's.
-- AI features (diagrams, narrated slides, Submission Letters, literature ranking, the Topic Finder brief's AI summary, and any tool whose click path says it needs a key) run only on the user's own AI key or their institution's. ORBIT runs no AI of its own for them. Reading a journal's guidelines link or PDF is the exception and needs Starter or Ultra.
-- Keys are saved by the user on their Profile page (`/dashboard/profile`): an AI key (OpenAI, Anthropic or Groq) and an optional free OpenAlex key that lifts the search limits. If a page says "Add your AI key to use this" or a key is not working, the user fixes it there.
+- AI features (diagrams, narrated slides, Submission Letters, literature ranking, the Topic Finder brief's AI summary, and any tool whose click path says it uses AI) are included in Starter and Ultra, up to a monthly limit. On Base they run only on the user's own AI key. At the limit the page says so: the user adds their own key or waits.
+- The user saves keys on the Profile page (`/dashboard/profile`): an AI key (OpenAI, Anthropic, Groq or OpenRouter; needed on Base, optional on paid plans) and an optional free OpenAlex key that lifts the search limits. If a page says "AI is included in Starter and Ultra" or a key fails, the user fixes it there.
 
 ## 5. The connector
 
